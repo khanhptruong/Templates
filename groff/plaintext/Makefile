@@ -1,4 +1,4 @@
-.PHONEY: all clean view
+.PHONY: all clean view
 
 all: plaintext_template.txt
 

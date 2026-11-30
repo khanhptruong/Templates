@@ -1,4 +1,4 @@
-.PHONEY: all clean
+.PHONY: all clean
 
 all: memo_template.pdf
 

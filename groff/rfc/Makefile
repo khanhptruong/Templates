@@ -1,4 +1,4 @@
-.PHONEY: all clean
+.PHONY: all clean
 
 all: rfc3315.txt rfc3633.txt
 
