@@ -1,0 +1,26 @@
+.nr HM 0
+
+.tl 'README.txt'Title'2026 November 26'
+.tl '''K.Truong'
+
+.LP
+Header
+.IP
+.nh
+lorem ipsum dolor sit amet consectetur adipiscing elit sint quo adipiscing nihil dolor et vel consequatur autem non culpa in dolore soluta officia corrupti irure ex laborum occaecat quo tempore corrupti velit ducimus ex expedita animi quos est ut est do consequat aut mollitia commodo qui fugiat culpa sunt cillum
+.LP
+Lists:
+.IP
+.nh
+List of Stuff
+.RS
+.IP Apple
+A red fruit.
+.IP Orange
+An orange fruit.
+.IP Banana
+A yellow fruit.
+.RE
+.sp 2
+.tl ''- END-OF-FILE -''
+.pl \n(nlu
