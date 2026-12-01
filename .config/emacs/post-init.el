@@ -82,6 +82,9 @@
   (setq evil-want-integration t)
   (setq evil-want-keybinding nil)
 
+  ;; Disable by default
+  (setq evil-default-state 'emacs)
+
   ;; Make :s in visual mode operate only on the actual visual selection
   ;; (character or block), instead of the full lines covered by the selection
   (setq evil-ex-visual-char-range t)
